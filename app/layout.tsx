@@ -10,7 +10,7 @@ const script = Great_Vibes({ subsets: ["latin"], weight: "400", variable: "--fon
 const monogram = Pinyon_Script({ subsets: ["latin"], weight: "400", variable: "--font-monogram" });
 
 export const metadata: Metadata = {
-  title: `${invite.groom} & ${invite.bride} · Wedding Invitation`,
+  title: `${invite.bride} & ${invite.groom} · Wedding Invitation`,
   description: `Join us on ${invite.date.month} ${invite.date.day}, ${invite.date.year}`,
 };
 

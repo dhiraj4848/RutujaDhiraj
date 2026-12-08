@@ -16,7 +16,7 @@ export default function Footer() {
         {invite.closing}
       </p>
       <p className="script" style={{ fontSize: 34, color: "var(--red)", marginTop: 10 }}>
-        {invite.groom} &amp; {invite.bride}
+        {invite.bride} &amp; {invite.groom}
       </p>
       <p className="caps small" style={{ marginTop: 6, color: "var(--red)" }}>{invite.family}</p>
     </motion.footer>

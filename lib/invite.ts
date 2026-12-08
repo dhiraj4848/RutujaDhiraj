@@ -13,7 +13,7 @@ export const invite = {
   // Top invocation line on the card.
   invocation: "॥ Shri Ganeshay Namah ॥",
   // Monogram shown in the loader splash and hero.
-  monogram: "DR",
+  monogram: "RD",
 
   // Short names (used across hero, loader, footer, page title).
   groom: "Dhiraj",
@@ -82,5 +82,5 @@ export const invite = {
 
   // Closing lines from the card.
   closing: "Your presence and blessings will make the occasion complete.",
-  family: "The Pawar Family",
+  family: "The Bodhe (Inamdar) Family",
 };
